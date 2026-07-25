@@ -1,84 +1,61 @@
 <h1 align="center">Hi 👋, I'm Mohit Verma</h1>
-<h3 align="center">Full Stack Developer | Exploring AI & Machine Learning</h3>
+<h3 align="center">Full-Stack Developer (MERN) | React Native | AI-Integrated Applications</h3>
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
 
 ---
 
 ### 🚀 About Me
-- 🎓 MCA Final Year Student  
-- 💻 Full Stack Developer (PHP, CodeIgniter)  
-- 🤖 Currently exploring **Artificial Intelligence & Machine Learning**  
-- 📊 Learning **Python, Data Science, and ML Algorithms**  
-- 🔥 Goal: Become a high-level Software Engineer with AI expertise  
+- 🎓 MCA Graduate (2026), AKTU — CGPA 8.01
+- 💻 Full-Stack Developer — React, Node.js, Express, MongoDB
+- 📱 Currently building **Charak Hospital**, a healthcare app in React Native + Expo
+- 🤖 Completed AI/ML training (LBSIMDS × SmartData Enterprises, Mohali) — now applying it as an intern at **Karvatech Solutions**
+- 🔗 Built **WebMind AI**, a RAG pipeline combining web scraping, vector search, and LLM-based answer generation
+- 🎯 Goal: Software Engineer at a product-based company, with AI integration as a core differentiator
 
 ---
 
-### 🌱 Currently Learning
-- Python for Data Science  
-- Machine Learning (Supervised & Unsupervised)  
-- Data Structures & Algorithms (DSA)  
-- MERN Stack (MongoDB, Express, React, Node)  
+### 🛠️ Currently Working On
+- **Charak Hospital** — React Native / Expo Router / Zustand mobile app (Karvatech Solutions)
+- Deepening Data Structures & Algorithms for interview prep
+- Deploying full-stack projects end-to-end (Render / Railway / Vercel)
 
 ---
 
 ### 💬 Ask Me About
-- PHP & CodeIgniter  
-- Core Java  
-- Web Development Basics  
+- MERN Stack (MongoDB, Express, React, Node.js)
+- React Native & Expo
+- RAG pipelines, LLM API integration, vector search
+- REST API design & backend architecture
+
+---
+
+### 📌 Featured Projects
+- **[WebMind AI](https://github.com/Mohit-verma81/WebMind-AI)** — RAG pipeline: Playwright scraping, MongoDB Atlas Vector Search, Groq LLM inference
+- **[landing-page-scraper](https://github.com/Mohit-verma81/landing-page-scraper)** — Production-ready Playwright scraper (browser/extractor/chunker modules)
+- **[charak-hospital](https://github.com/Mohit-verma81/charak-hospital)** — React Native + Expo healthcare app (in progress @ Karvatech)
+- **[python-ai-ml-journey](https://github.com/Mohit-verma81/python-dsa-ml-journey)** — Basic beginner level DSA + AI/ML practice log
 
 ---
 
 ### 📫 Contact Me
-- 📧 Email: **mohitv95558@gmail.com**
+- 📧 **collabwithmohit00@gmail.com**
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohit-verma-204289205)
 
 ---
 
-### ⚡ Fun Fact
-- 😄 I think I am funny (still under testing 😂)
+### 🛠️ Languages & Tools
 
----
-
-### 🔗 Connect With Me
 <p align="left">
-<!-- Add LinkedIn / GitHub / Twitter links here -->
-</p>
-
----
-
-### 🛠️ Languages and Tools
-<p align="left">
-
-<a href="https://www.python.org" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.w3.org/html/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.w3schools.com/css/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.php.net" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://codeigniter.com/" target="_blank">
-<img src="https://cdn.iconscout.com/icon/free/png-512/free-codeigniter-4-1175201.png" width="40" height="40"/>
-</a>
-
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
-</a>
-
+<a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/></a>
+<a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40"/></a>
+<a href="https://expressjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40" height="40"/></a>
+<a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" height="40"/></a>
+<a href="https://www.javascript.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/></a>
+<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40"/></a>
+<a href="https://reactnative.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/></a>
+<a href="https://expo.dev/" target="_blank"><img src="https://www.vectorlogo.zone/logos/expoio/expoio-icon.svg" width="40" height="40"/></a>
+<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
+<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/></a>
+<a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a>
 </p>
