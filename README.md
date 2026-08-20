@@ -40,7 +40,7 @@
 
 ### 📫 Contact Me
 - 📧 **collabwithmohit00@gmail.com**
-- 💼 [LinkedIn](https://www.linkedin.com/in/mohit-verma-204289205)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohit-verma-dev)
 
 ---
 
