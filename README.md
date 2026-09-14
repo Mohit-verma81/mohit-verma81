@@ -36,6 +36,11 @@
 - **[charak-hospital](https://github.com/Mohit-verma81/charak-hospital)** — React Native + Expo healthcare app (in progress @ Karvatech)
 - **[python-ai-ml-journey](https://github.com/Mohit-verma81/python-dsa-ml-journey)** — Basic beginner level DSA + AI/ML practice log
 
+### 🌐 Websites Built
+- **[LBSGOI — Lal Bahadur Shastri Group of Institutions](https://lbsgoi-website.vercel.app/)** — Institutional website frontend built in React
+- **[LBSIMDS — Lal Bahadur Shastri Institute of Management and Development Studies](https://lbsimds-five.vercel.app/)** — Institutional website frontend
+- **[Kapishwar Gurukul](https://kapishwargurukul.vercel.app/)** — Institutional website frontend
+
 ---
 
 ### 📫 Contact Me
